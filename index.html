@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberCore | Future Hardware</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">CYBER<span>CORE</span></div>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Поиск девайсов...">
+        </div>
+        <nav class="nav-icons">
+            <div class="cart">🛒 <span id="cartCount">0</span></div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <h3>Конфигуратор</h3>
+            <div class="filter-group">
+                <h4>Категория</h4>
+                <label><input type="checkbox" class="cat-filter" value="GPU"> Видеокарты</label>
+                <label><input type="checkbox" class="cat-filter" value="CPU"> Процессоры</label>
+                <label><input type="checkbox" class="cat-filter" value="RAM"> Память</label>
+            </div>
+            <div class="filter-group">
+                <h4>Цена (₽)</h4>
+                <input type="number" id="minPrice" placeholder="От">
+                <input type="number" id="maxPrice" placeholder="До">
+            </div>
+            <button class="action-btn" id="resetFilters">Сбросить всё</button>
+        </aside>
+
+        <main class="main-content">
+            <div class="sort-bar">
+                <select id="sortSelect">
+                    <option value="default">Сортировка</option>
+                    <option value="low">Сначала дешевле</option>
+                    <option value="high">Сначала дороже</option>
+                </select>
+            </div>
+            <div class="catalog-grid" id="catalogGrid"></div>
+        </main>
+    </div>
+
+    <div id="quickView" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
